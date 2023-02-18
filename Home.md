@@ -1,4 +1,7 @@
+# Welcome!
+
 Welcome to the ModMenuLegacy wiki!
+
 Take a look at our following wiki pages, both for development and general information.
 
 # Getting Started
