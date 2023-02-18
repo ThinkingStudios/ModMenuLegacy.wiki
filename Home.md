@@ -1,6 +1,6 @@
 # Welcome!
 
-Welcome to the ModMenuLegacy wiki!
+Welcome to the Mod Menu Legacy wiki!
 
 Take a look at our following wiki pages, both for development and general information.
 
