@@ -1,5 +1,5 @@
 
-- Mod Menu is on maven at: https://maven.fabricmc.net/io/github/prospector/modmenu/
+- Mod Menu Legacy is on maven at `Jitpack`
 - The icon and the client-ness both come from the fabric.mod.json (as per the spec)
 - Badges and parenting are specified in a custom object in your fabric.mod.json as such:
 ```json5
